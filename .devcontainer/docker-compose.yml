@@ -1,0 +1,14 @@
+services:
+  saba:
+    build:
+      context: .
+    volumes:
+      - ../:/workspace:cached
+    ports:
+      - "5900:5900"
+      - "6080:6080"
+    devices:
+      - /dev/kvm:/dev/kvm
+    privileged: true
+    tty: true
+    command: sleep infinity

@@ -1,0 +1,24 @@
+{
+  "name": "SaBA Dev Environment",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "saba",
+  "workspaceFolder": "/workspace",
+
+  "postCreateCommand": "bash /entrypoint.sh &",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "vadimcn.vscode-lldb",
+        "tamasfe.even-better-toml",
+        "serayuzgur.crates"
+      ],
+      "settings": {
+        "rust-analyzer.cargo.target": "x86_64-unknown-none"
+      }
+    }
+  },
+
+  "remoteUser": "root"
+}
